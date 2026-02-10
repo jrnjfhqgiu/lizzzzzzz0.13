@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  font-family: 'Times New Roman', serif;
+  background-color: #800000; /* Granate */
+  color: #fff;
+  text-align: center;
+}
+
+.pantalla {
+  display: none;
+  padding: 50px;
+}
+
+.pantalla.active {
+  display: block;
+}
+
+h1, h2 {
+  margin-bottom: 20px;
+}
+
+/* Botones */
+button {
+  font-family: 'Times New Roman', serif;
+  font-size: 20px;
+  padding: 10px 20px;
+  margin: 20px;
+  cursor: pointer;
+  border-radius: 10px;
+  border: none;
+  background-color: #b22222; / * Rojo fuego más claro que el granate */
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.1);
+ background-color: #ff4c4c; /* Color más claro al pasar el mouse */
+}
+
+.oculto {
+  display: none;
+}
+
+/* Puzzle */
+#puzzleContainer {
+  display: grid;
+  grid-template-columns: repeat(4, 120px);
+  grid-template-rows: repeat(4, 120px);
+  gap: 4px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.pieza {
+  transition: transform 0.2s ease;
+  border: 2px solid #fff;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+  cursor: pointer;
+  background-size: 400% 400%;
+}
+
+.pieza:hover {
+  transform: scale(1.05);
+}
+
+/* Sopa de letras */
+#sopaContainer span {
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  text-align: center;
+  margin: 1px;
+  border: 1px solid #fff;
+}
+
+/* Corazones */
+#corazonesContainer {
+  position: relative;
+  width: 100%;
+  height: 400px;
+}
+
+.corazon {
+  position: absolute;
+  font-size: 20px;
+  cursor: pointer;
+  color: pink;
+  user-select: none;
+  transition: transform 0.3s;
+}
+
+/* Contador */
+#contador {
+  font-size: 80px;
+  margin-top: 50px;
+}
+
+/* Pantalla final */
+#pantallaFinal {
+  margin-top: 50px;
+}
+
+#btnNo, #btnSi {
+  transition: all 0.3s ease;
+}

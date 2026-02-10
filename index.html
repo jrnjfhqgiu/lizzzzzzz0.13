@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>San Valentín Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Pantalla de Inicio -->
+  <div id="inicio" class="pantalla active">
+    <h1>¿Quieres jugar conmigo?</h1>
+    <button id="btnEmpezar">Empezar</button>
+  </div>
+
+  <!-- Nivel 1: Puzzle -->
+  <div id="nivel1" class="pantalla">
+    <h2>Misión 1: Arma el puzzle</h2>
+    <div id="puzzleContainer"></div>
+    <div id="nivel1Frase" class="oculto">
+      <p>Así como este puzzle, todo tiene sentido cuando estamos juntas, porque siempre encontramos la manera de encajar.</p>
+      <button class="btnContinuar" data-next="nivel2">Continuar</button>
+    </div>
+  </div>
+
+  <!-- Nivel 2: Sopa de letras -->
+  <div id="nivel2" class="pantalla">
+    <h2>Misión 2: Encuentra la frase</h2>
+    <div id="sopaContainer"></div>
+    <div id="nivel2Frase" class="oculto">
+      <p>Entre todas las personas del mundo, siempre te elegiría a ti.</p>
+      <button class="btnContinuar" data-next="nivel3">Continuar</button>
+    </div>
+  </div>
+
+  <!-- Nivel 3: Corazones flotantes -->
+  <div id="nivel3" class="pantalla">
+    <h2>Misión 3: Haz desaparecer los corazones</h2>
+    <div id="corazonesContainer"></div>
+    <div id="nivel3Frase" class="oculto">
+      <p>Mi amor por ti es tan grande que puede con todo.</p>
+      <button class="btnContinuar" data-next="nivel4">Continuar</button>
+    </div>
+  </div>
+
+  <!-- Nivel 4: Contador -->
+  <div id="nivel4" class="pantalla">
+    <h2>Misión 4: Espera 5 segundos</h2>
+    <div id="contador">5</div>
+    <div id="nivel4Frase" class="oculto">
+      <p>Incluso cuando toque esperar, lo haría toda la vida si se trata de ti.</p>
+      <button class="btnContinuar" data-next="nivel5">Continuar</button>
+    </div>
+  </div>
+
+  <!-- Nivel 5: Pantalla final -->
+  <div id="nivel5" class="pantalla">
+    <h2>¿Quieres ser mi San Valentín? ❤️</h2>
+    <div id="pantallaFinal">
+      <button id="btnSi">Sí</button>
+      <button id="btnNo">No</button>
+      <div id="mensajeFinal" class="oculto">
+        <p>Te amo, y siempre lo haré ❤️</p>
+        <p>Con amor, Day ❤️</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
